@@ -1,22 +1,3 @@
-// export default function Topbar() {
-//   return (
-//     <div className="h-14 bg-topbar border-b border-border shadow-sm flex items-center justify-between px-4">
-
-//       <input
-//         type="text"
-//         placeholder="Buscar..."
-//         className="bg-hover px-3 py-2 rounded-lg outline-none w-64 border border-border"
-
-//       />
-
-//       <div className="flex items-center gap-3">
-//         <span className="font-medium">Administrador</span>
-//         <div className="w-10 h-10 rounded-full bg-gray-300" />
-//       </div>
-//     </div>
-//   );
-// }
-
 //responsive
 import { Menu } from "lucide-react";
 
